@@ -1,0 +1,20 @@
+name: check
+on:
+  pull_request:
+  push:
+    branches: [main]
+jobs:
+  generated:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/build.mjs --check
+      - name: page scripts parse as one function each
+        run: |
+          for f in skills/*/scripts/*.js; do
+            node -e 'const s=require("fs").readFileSync(process.argv[1],"utf8"); const f=new Function("return ("+s+")")(); if (typeof f!=="function") throw new Error(process.argv[1]+" is not a function")' "$f"
+          done
