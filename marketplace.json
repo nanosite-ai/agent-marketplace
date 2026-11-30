@@ -1,0 +1,38 @@
+{
+  "name": "nanosite",
+  "description": "Skills, MCP servers and rules for any agent, by nanosite.ai.",
+  "skills": [
+    {
+      "name": "gmail-web",
+      "description": "Read Gmail quickly with page scripts - the inbox rows and the open thread's messages - instead of full page snapshots.",
+      "path": "skills/gmail-web",
+      "scripts": [
+        "inbox.js",
+        "thread.js"
+      ]
+    },
+    {
+      "name": "whatsapp-web",
+      "description": "Read WhatsApp Web quickly with page scripts - the open chat's last messages and the chats with unread messages - instead of full page snapshots.",
+      "path": "skills/whatsapp-web",
+      "scripts": [
+        "read-chat.js",
+        "unread.js"
+      ]
+    }
+  ],
+  "mcp": [
+    {
+      "name": "playwright",
+      "description": "A browser the agent drives: open pages, read them, click and type (Playwright MCP).",
+      "path": "mcp/playwright.json"
+    }
+  ],
+  "rules": [
+    {
+      "name": "token-economy",
+      "description": "Take the approach that costs the fewest tokens; repeated actions are scripts, and a broken script is fixed and proposed back.",
+      "path": "rules/token-economy.md"
+    }
+  ]
+}

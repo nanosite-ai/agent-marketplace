@@ -1,0 +1,7 @@
+{
+  "description": "A browser the agent drives: open pages, read them, click and type (Playwright MCP).",
+  "server": {
+    "command": "npx",
+    "args": ["-y", "@playwright/mcp@0.0.85"]
+  }
+}

@@ -36,6 +36,17 @@
       "homepage": "https://github.com/nanosite-ai/nanodev",
       "license": "MIT",
       "category": "development"
+    },
+    {
+      "name": "agent-skills",
+      "source": "./claude/agent-skills",
+      "description": "By nanosite.ai. The agent marketplace's skills (scripts first, to save tokens).",
+      "author": {
+        "name": "nanosite.ai",
+        "url": "https://nanosite.ai"
+      },
+      "license": "MIT",
+      "category": "productivity"
     }
   ]
 }

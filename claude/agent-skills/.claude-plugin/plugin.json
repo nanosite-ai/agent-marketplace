@@ -1,0 +1,9 @@
+{
+  "name": "agent-skills",
+  "description": "By nanosite.ai. The agent marketplace's skills (scripts first, to save tokens) as a Claude Code plugin.",
+  "author": {
+    "name": "nanosite.ai",
+    "url": "https://nanosite.ai"
+  },
+  "license": "MIT"
+}
