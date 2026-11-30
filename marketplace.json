@@ -12,6 +12,15 @@
       ]
     },
     {
+      "name": "social-queue",
+      "description": "Talk to the nanosite.ai Social Command Center queue from its logged-in tab with one page-script call - lease approved posts, heartbeat, report, status, metrics - instead of hand-written fetch code.",
+      "path": "skills/social-queue",
+      "scripts": [
+        "call.js",
+        "media.js"
+      ]
+    },
+    {
       "name": "whatsapp-web",
       "description": "Read WhatsApp Web quickly with page scripts - the open chat's last messages and the chats with unread messages - instead of full page snapshots.",
       "path": "skills/whatsapp-web",
