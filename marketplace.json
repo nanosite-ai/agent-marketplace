@@ -3,6 +3,12 @@
   "description": "Skills, MCP servers and rules for any agent, by nanosite.ai.",
   "skills": [
     {
+      "name": "cs-screen",
+      "description": "NanoSite's customer-success screen, funnel and AI sessions on nanosite.ai - where owners, plans, drafts and journeys are, and how to log every interaction. Use before researching or logging an owner.",
+      "path": "skills/cs-screen",
+      "scripts": []
+    },
+    {
       "name": "gmail-web",
       "description": "Read Gmail quickly with page scripts - the inbox rows and the open thread's messages - instead of full page snapshots.",
       "path": "skills/gmail-web",
